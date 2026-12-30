@@ -39,10 +39,10 @@ Download the latest Windows installer:
 This repository is intended to make the LoLGuide application easily
 accessible to users and simplify the installation process.
 
-## Reporting Issues
+## Screenshots
+<img width="1368" height="874" alt="Screenshot 2026-12-30 044459" src="https://github.com/user-attachments/assets/364a1a68-c13c-4e16-84c7-227216864373" />
+<img width="1368" height="876" alt="Screenshot 2026-12-30 044434" src="https://github.com/user-attachments/assets/d98e8b1d-2123-42ec-99a0-6cc43e2b2773" />
 
-If you encounter any installation or application issues, please report
-them through the GitHub Issues section.
 
 ## Support the Project
 
