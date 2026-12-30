@@ -44,20 +44,20 @@ accessible to users and simplify the installation process.
 <img width="1368" height="876" alt="Screenshot 2026-12-30 044434" src="https://github.com/user-attachments/assets/d98e8b1d-2123-42ec-99a0-6cc43e2b2773" />
 
 
-## Support the Project
+## ❤️ Support the Project
 
-If you find this project useful, you can support its continued
-development through a donation.
+If you enjoy using DotA 1 Guide and find it helpful,
+please consider supporting the project with a donation.
 
-**USDT (TRC20):**
+### Donate with USDT (Tether)
 
-`YOUR_USDT_TRC20_WALLET_ADDRESS`
+| Cryptocurrency | Network | Wallet Address |
+|---|---|---|
+| USDT | TRC20 (TRON) | `TNbcbgKBS7EfPZEAQohc4Tsga1aWgNDd5k` |
+| USDT | ERC20 (Ethereum) | `0x0420646accc9de9bb56df8b7a80744353b1ffff7` |
+| USDT | BEP20 (BNB Smart Chain) | `0x0420646accc9de9bb56df8b7a80744353b1ffff7` |
 
-**USDT (BEP20):**
-
-`YOUR_USDT_BEP20_WALLET_ADDRESS`
-
-Thank you for your support!
+Thank you for supporting the project!
 
 ## Disclaimer
 
